@@ -1,0 +1,8 @@
+{
+  "account": "5ERuAB44MNBCyNkdoGzXWT68quP7D49edCFF2BcvkCxLfsdi",
+  "endpoint": "https://flop16.tora-ai.jp:8443",
+  "source": "scan",
+  "references": [
+    "https://flop16.tora-ai.jp"
+  ]
+}
